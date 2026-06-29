@@ -1,0 +1,51 @@
+{
+  "name": "@telenow/wix-app",
+  "version": "1.0.0",
+  "description": "Free Wix app: AI voice calls that confirm COD orders (cut RTO returns), recover abandoned carts, confirm new orders, send delivery/shipping updates, retry failed deliveries, call back new leads instantly (speed to lead), win back lapsed customers, and collect review/NPS feedback — in a natural multilingual voice (English, Hindi & more), with each call's outcome written back onto the Wix order or contact. Runs on your existing Telenow agents; requires a Telenow account billed on usage.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "roundtrip": "node test/roundtrip.mjs",
+    "dev:seed": "node scripts/seed-demo.js",
+    "dev:preview": "npm run dev:seed && WIX_APP_ID=dev WIX_APP_SECRET=dev HOST=http://localhost:3000 PORT=3000 node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "keywords": [
+    "wix",
+    "telenow",
+    "voice-ai",
+    "ai-voice-agent",
+    "abandoned-cart-recovery",
+    "cod-confirmation",
+    "cash-on-delivery",
+    "rto-reduction",
+    "order-confirmation-call",
+    "delivery-updates",
+    "shipping-notifications",
+    "failed-delivery",
+    "ndr-retry",
+    "lead-callback",
+    "speed-to-lead",
+    "win-back",
+    "customer-re-engagement",
+    "review-request",
+    "nps-feedback",
+    "automated-phone-calls",
+    "outbound-calling",
+    "multilingual-voice",
+    "where-is-my-order",
+    "ecommerce-automation",
+    "customer-retention",
+    "rto"
+  ]
+}
